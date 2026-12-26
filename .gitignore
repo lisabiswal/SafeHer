@@ -1,0 +1,12 @@
+.env
+*serviceAccount*.json
+*firebase-adminsdk*.json
+node_modules/
+dist/
+__pycache__/
+venv/
+.venv/
+.ipynb_checkpoints/
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
